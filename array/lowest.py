@@ -4,3 +4,5 @@ for i in range(0, len(array)):
     if array[i] < min_val:
         min_val = array[i]
 print("lowest value is ", min_val)
+
+
